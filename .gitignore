@@ -1,0 +1,18 @@
+# 1. Thư viện (Rất nặng, không up lên)
+node_modules/
+
+# 2. Database (Dữ liệu riêng tư, không up lên)
+*.sqlite
+*.db
+database.sqlite
+
+# 3. Các file hệ thống rác (Mac/Windows tự sinh ra)
+.DS_Store
+Thumbs.db
+
+# 4. File môi trường (Chứa mật khẩu, API key nếu sau này dùng)
+.env
+
+# 5. File log lỗi
+npm-debug.log
+*.log
